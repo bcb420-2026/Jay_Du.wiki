@@ -10,6 +10,6 @@ GSE IDs: GSE119732, GSE233947
 - Biotype Variance: Mapping success rates vary wildly depending on whether the study focuses on protein-coding regions or the whole transcriptome (including the "dark matter" of lncRNAs).
 
 All code and results are available on GitHub:  
-👉 [Using Identifier Mapping Exercises](https://bcb420-2026.github.io/Jay_Du/in_class_exercises/identity_mapping/docs/)  
+👉 [Using Identifier Mapping Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/identity_mapping/docs/)  
 
 {{CC-BY}}
