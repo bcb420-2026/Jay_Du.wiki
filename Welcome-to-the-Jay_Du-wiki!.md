@@ -1,9 +1,6 @@
 # Welcome to the Jay_Du wiki!
 
 ---
-author: "Jay Du"
-output: github_document
----
 
 This page serves as a central hub for my learning journal entries throughout the semester.  
 Each entry documents tutorials, assignments, and key learning milestones in BCB420.
