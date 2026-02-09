@@ -41,6 +41,6 @@ However, it is available on [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi
 - Filtering by platform and organism helps focus on relevant datasets.
 
 All code and results are available on GitHub:  
-👉 [Using GEOmetadb Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/using_geometadb/docs/index.html)  
+👉 [Using GEOmetadb Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/using_geometadb/docs)  
 
 {{CC-BY}}
