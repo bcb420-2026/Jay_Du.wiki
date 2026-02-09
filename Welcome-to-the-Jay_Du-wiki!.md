@@ -1,5 +1,6 @@
+# Welcome to the Jay_Du wiki!
+
 ---
-title: "Welcome to the Jay_Du wiki!"
 author: "Jay Du"
 output: github_document
 ---
