@@ -12,6 +12,6 @@ Completed the GEOmetadb exercises for the following series:
 
 
 All code and results are available on GitHub:  
-👉 [Using GEOmetadb Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/normalization/docs)  
+👉 [Normalization Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/normalization/docs)  
 
 {{CC-BY}}
