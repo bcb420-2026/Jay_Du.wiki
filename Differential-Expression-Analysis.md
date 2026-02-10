@@ -5,7 +5,7 @@
 Completed the differential expression analysis, statistical validation, and visualization for the following series:
 **GSE ID:** GSE223077  
 
-**Key Learnings:** * **Model Selection:** Utilizing the **Quasi-Likelihood (QL) F-test** in `edgeR` offered a robust, conservative approach for estimating dispersion, which is essential for ensuring reliable results in studies with small replicate sizes.
+**Key Learnings:** **Model Selection:** Utilizing the **Quasi-Likelihood (QL) F-test** in `edgeR` offered a robust, conservative approach for estimating dispersion, which is essential for ensuring reliable results in studies with small replicate sizes.
 * **Multiple Testing Correction:** Applying the **Benjamini-Hochberg (BH)** procedure was a critical step to control the False Discovery Rate (FDR); this correction filtered out approximately 750 expected false positives, resulting in a set of **2,487** statistically significant DEGs.
 * **Threshold Strategy:** Setting an **FDR < 0.05** without an additional log-fold change filter allowed for a more comprehensive capture of the smoking response, highlighting coordinated shifts in oxidative stress and inflammatory pathways that might be missed with more restrictive magnitude cutoffs.
 * **Clustering Dynamics:** Visualization through heatmap analysis revealed that **Genotype** (ADGRG6_kd vs. WT) served as the primary driver for sample clustering, indicating that the loss of the ADGRG6 mechanosensor fundamentally reshapes the cellular transcriptome even before the impact of acute smoke exposure.
