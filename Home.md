@@ -27,19 +27,19 @@ This wiki documents my learning progress, technical skill development, and refle
 
 ### Data Processing & Analysis
 - **[Identifier Mapping](https://github.com/bcb420-2026/Jay_Du/wiki/Identifier-mapping)**  
-  *Last edited: Feb 8th, 2026*
+  *Last edited: Feb 10th, 2026*
 
 - **[Normalisation](https://github.com/bcb420-2026/Jay_Du/wiki/Normalisation)**  
-  *Last edited: Feb 8th, 2026*
+  *Last edited: Feb 10th, 2026*
 
 - **[Differential Expression Analysis](https://github.com/bcb420-2026/Jay_Du/wiki/Differential-expression-analysis)**  
-  *Last edited: Feb 8th, 2026*
+  *Last edited: Feb 10th, 2026*
 
 ---
 
 ### Assignments
 - **[Assignment 1 Journal](https://github.com/bcb420-2026/Jay_Du/wiki/Journal-for-Assignment-1)**  
-  *Last edited: Feb 8th, 2026*
+  *Last edited: Feb 10th, 2026*
 
 ---
 
