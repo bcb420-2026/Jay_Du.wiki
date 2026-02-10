@@ -14,4 +14,11 @@ Completed the GEOmetadb exercises for the following series:
 All code and results are available on GitHub:  
 👉 [Normalization Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/normalization/docs)  
 
+---
+
+## Reference
+
+Isserlin, R. (2026, Feb 10). Exercise_data_normalization (GitHub). https://github.com/bcb420-2026/Exercise_data_normalization
+Isserlin, R. (2026, Feb 10). Lecture 6 - Normalization. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41771204?module_item_id=7568468.
+
 {{CC-BY}}
