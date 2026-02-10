@@ -43,4 +43,10 @@ However, it is available on [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi
 All code and results are available on GitHub:  
 👉 [Using GEOmetadb Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/using_geometadb/docs)  
 
+---
+
+## Reference
+
+Isserlin, R. (2026, Feb 10). Exercise_Finding_Expression_data. GitHub. https://github.com/bcb420-2026/Exercise_Finding_Expression_data
+
 {{CC-BY}}
