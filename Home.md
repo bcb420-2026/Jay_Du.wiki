@@ -43,6 +43,10 @@ This wiki documents my learning progress, technical skill development, and refle
 
 ---
 
+## Reference
+
+Isserlin, R. (2026). Lecture 1 - Docker. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41111362?module_item_id=7359320.
+Srivastav, R. (2025). Our First Image. A Docker Tutorial for Beginners. https://docker-curriculum.com/#our-first-image.
 
 {{CC-BY}}
 
