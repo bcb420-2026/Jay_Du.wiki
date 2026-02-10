@@ -12,4 +12,11 @@ GSE IDs: GSE119732, GSE233947
 All code and results are available on GitHub:  
 👉 [Using Identifier Mapping Exercises](https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/id_mapping/docs/)  
 
+---
+
+## Reference
+
+Isserlin, R. (2026, Jan 27). Exercise_identifier_mapping (GitHub). https://github.com/bcb420-2026/Exercise_identifier_mapping  
+Isserlin, R. (2026). Lecture 5 - Identifier Mapping. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41771201?module_item_id=7554149.
+
 {{CC-BY}}
