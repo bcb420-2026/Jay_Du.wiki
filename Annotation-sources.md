@@ -78,8 +78,10 @@ Cross-referenced identifiers include:
 
 ## Reference
 
-Kanehisa, M., & Goto, S. (2000). KEGG: Kyoto Encyclopedia of Genes and Genomes. Nucleic Acids Research, 28(1), 27–30. https://doi.org/10.1093/nar/28.1.27
-Kanehisa, M., Furumichi, M., Sato, Y., Ishiguro-Watanabe, M., & Tanabe, M. (2023). KEGG: integrating viruses and cellular organisms. Nucleic Acids Research, 51(D1), D587–D592. https://doi.org/10.1093/nar/gkac963
-KEGG: Kyoto Encyclopedia of Genes and Genomes. (2026). [https://www.kegg.jp/](https://www.kegg.jp/?utm_source=chatgpt.com)
+Kanehisa, M., & Goto, S. (2000). KEGG: Kyoto Encyclopedia of Genes and Genomes. Nucleic Acids Research, 28(1), 27–30. https://doi.org/10.1093/nar/28.1.27  
+
+Kanehisa, M., Furumichi, M., Sato, Y., Ishiguro-Watanabe, M., & Tanabe, M. (2023). KEGG: integrating viruses and cellular organisms. Nucleic Acids Research, 51(D1), D587–D592. https://doi.org/10.1093/nar/gkac963  
+
+KEGG: Kyoto Encyclopedia of Genes and Genomes. (2026). [https://www.kegg.jp/](https://www.kegg.jp/?utm_source=chatgpt.com)  
 
 {{CC-BY}}
