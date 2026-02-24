@@ -14,8 +14,6 @@
 
 For human genes (organism code *hsa*), KEGG links genes to pathways, molecular systems, and diseases, providing systems-level functional annotation rather than ontology-based classification.
 
-**Citation:**  
-Kanehisa M, Goto S. (2000). *KEGG: Kyoto Encyclopedia of Genes and Genomes.* Nucleic Acids Research.
 
 ---
 
