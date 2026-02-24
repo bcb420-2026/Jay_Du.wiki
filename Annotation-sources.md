@@ -2,7 +2,6 @@
 
 **Date:** February 24th, 2026  
 
-# KEGG – Example Annotation Dataset
 
 ## What sort of data is it? What sort of information does it offer?
 
