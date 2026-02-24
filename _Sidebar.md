@@ -10,6 +10,8 @@
     * [[Identifier Mapping]]
     * [[Normalisation]]
     * [[Differential Expression Analysis]]
+* **Data Annotation**
+    *[[Annotation sources]]
 * **Assignments**
     * [[Journal for Assignment 1|Assignment 1 Journal]]
 
