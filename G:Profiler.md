@@ -1,4 +1,4 @@
-# G:Profiler Exercise Log
+# G:Profiler Exercise
 
 **Date:** February 27th, 2026  
 
