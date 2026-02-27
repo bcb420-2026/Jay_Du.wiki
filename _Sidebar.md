@@ -13,6 +13,7 @@
 * **Data Annotation**
     * [[Annotation Sources]]
     * [[G:Profiler]]
+    * [[GSEA]]
 * **Assignments**
     * [[Journal for Assignment 1|Assignment 1 Journal]]
 
