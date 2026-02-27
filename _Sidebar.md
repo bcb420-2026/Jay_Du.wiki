@@ -11,7 +11,8 @@
     * [[Normalisation]]
     * [[Differential Expression Analysis]]
 * **Data Annotation**
-    *[[Annotation sources]]
+    * [[Annotation Sources]]
+    * [[G:Profiler]]
 * **Assignments**
     * [[Journal for Assignment 1|Assignment 1 Journal]]
 
