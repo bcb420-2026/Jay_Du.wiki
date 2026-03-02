@@ -83,6 +83,10 @@ This confirms strong immune activation and interferon signaling in the immunorea
 
 ---
 
+View detailed report at [GSEA Report]{https://github.com/bcb420-2026/Jay_Du/tree/main/in_class_exercises/gsea_analysis_result}
+
+---
+
 ## Reference
 
 Broad Institute & UC San Diego. (2026, Feb 27). Gene Set Enrichment Analysis (GSEA) software. https://www.gsea‑msigdb.org/gsea/index.jsp
