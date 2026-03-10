@@ -10,8 +10,9 @@ All code and results are available on GitHub:
 
 ---
 
-# Logs and Thoughts
+# Thoughts on the Assignment
 
+Overall, this assignment was a highly valuable experience that provided great hands-on familiarity with ORA and GSEA enrichment analysis workflows. While interpreting the biological pathways was very rewarding, navigating Cytoscape proved to be a significant challenge due to its steep learning curve and clunky interface. In particular, the tediousness of arranging networks—especially having to select nodes one by one without an intuitive region-selection tool—was frustrating, but the analytical skills gained ultimately made the effort worthwhile.
 
 
 ---
