@@ -16,4 +16,4 @@ All code and results are available on GitHub:
 
 ---
 
-## Reference
+# Reference
