@@ -1,4 +1,4 @@
-# Journal and Process Log: Assignment 1
+# Journal and Process Log: Assignment 2
 
 **Date:** March 10th, 2026  
 
