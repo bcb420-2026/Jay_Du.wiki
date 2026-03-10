@@ -12,10 +12,12 @@
     * [[Differential Expression Analysis]]
 * **Data Annotation**
     * [[Annotation Sources]]
+* **Enrichment Analysis**
     * [[G:Profiler]]
     * [[GSEA]]
 * **Assignments**
     * [[Journal for Assignment 1|Assignment 1 Journal]]
+    * [[Journal for Assignment 2|Assignment 2 Journal]]
 
 ---
 
