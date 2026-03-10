@@ -11,7 +11,7 @@ Completed the data selection, preprocessing, and differential expression analysi
 - **Statistical Robustness:** Using the edgeR Quasi-Likelihood pipeline provides a more conservative and reliable dispersion estimate than standard methods, which is crucial when analyzing environmental stressors.
 
 All code and results are available on GitHub:  
-👉 [BCB420 Assignment 1 - GSE223077 Analysis](https://github.com/bcb420-2026/Jay_Du/)  
+👉 [BCB420 Assignment 1 - GSE223077 Analysis](https://github.com/bcb420-2026/Jay_Du/A1_JayDu.Rmd)  
 
 ---
 
