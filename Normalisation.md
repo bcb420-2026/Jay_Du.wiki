@@ -3,6 +3,23 @@
 **Date:** February 9th, 2026  
 **Duration:** 3-4 hours
 
+---
+
+## Objectives
+
+To learn and implement various normalization strategies for transcriptomic data.
+
+---
+
+## Procedures
+
+- Library size scaling with CPM and TPM
+- Use either TMM from edgeR or RLE from DESeq2 to adjust effective library size and outliers.
+
+---
+
+## Result
+
 Completed the GEOmetadb exercises for the following series:  
 **GSE IDs:** GSE119732, GSE122380
 
@@ -17,9 +34,18 @@ All code and results are available on GitHub:
 
 ---
 
+## Next Step
+
+Learn how to perform analysis
+
+---
+
 ## Reference
 
 Isserlin, R. (2026, Feb 10). Exercise_data_normalization (GitHub). https://github.com/bcb420-2026/Exercise_data_normalization
+
 Isserlin, R. (2026, Feb 10). Lecture 6 - Normalization. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41771204?module_item_id=7568468.
 
-{{CC-BY}}
+Love, Michael I., Wolfgang Huber, and Simon Anders. 2014. “Moderated Estimation of Fold Change and Dispersion for RNA-Seq Data with DESeq2.” Genome Biology 15 (12): 550.
+
+Robinson, Mark D., and Alicia Oshlack. 2010. “A Scaling Normalization Method for Differential Expression Analysis of RNA-Seq Data.” Genome Biology 11 (3): R25.
