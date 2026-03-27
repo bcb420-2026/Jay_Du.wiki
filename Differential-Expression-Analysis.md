@@ -1,6 +1,7 @@
 # Differential Expression Analysis Log
 
 **Date:** February 10th, 2026  
+**Duration:** 4 hours
 
 Completed the differential expression analysis, statistical validation, and visualization for the following series:
 **GSE ID:** GSE223077  
