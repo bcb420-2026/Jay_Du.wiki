@@ -6,12 +6,11 @@
 
 * **Databases & Resources**
     * [[GEOmetadb Tutorial]]
+    * [[Annotation Sources]]
 * **Data Processing**
     * [[Identifier Mapping]]
     * [[Normalisation]]
     * [[Differential Expression Analysis]]
-* **Data Annotation**
-    * [[Annotation Sources]]
 * **Enrichment Analysis**
     * [[G:Profiler]]
     * [[GSEA]]
