@@ -16,7 +16,7 @@ To master the standardization of transcriptomic data by stripping version suffix
 - Database Connection: Connected to the Ensembl BioMart database using useMart(). 
 - Dataset Selection: Targeted the hsapiens_gene_ensembl dataset to focus exclusively on human genomic annotations.
 - Attribute Identification: Selected ensembl_gene_id as the input "filter" and hgnc_symbol as the desired "attribute" (output).
-- Data Cleaning: Developed a "strip" function using sub("\\..*$", "", x) to remove version suffixes (the dot and trailing digits) from the raw IDs.
+- Data Cleaning: Developed a "strip" function to remove version suffixes (the dot and trailing digits) from the raw IDs.
 - Mapping: Executed the query using getBM().
 
 ---
