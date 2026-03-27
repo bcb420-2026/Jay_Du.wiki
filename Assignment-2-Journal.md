@@ -55,27 +55,51 @@ Overall, this assignment was a highly valuable experience that provided great ha
 ## Reference
 
 Allaire, J. J., Y. Xie, J. McPherson, et al. 2023. R Markdown: Dynamic Documents for r. https://cran.r-project.org/package=rmarkdown.  
+
 Ashburner, Michael, Catherine A Ball, Judith A Blake, et al. 2000. “Gene Ontology: Tool for the Unification of Biology.” Nature Genetics 25 (1): 25–29.  
+
 Bader Lab. 2025. Bader Lab Gene Set Enrichment Database. https://download.baderlab.org/EM_Genesets/September_01_2025/Human/symbol/.  
+
 Davis, Sean, and Paul S Meltzer. 2007. “GEOquery: A Bridge Between the Gene Expression Omnibus (GEO) and BioConductor.” Bioinformatics 23 (14): 1846–47.  
+
 Durinck, Steffen, Paul T Spellman, Ewan Birney, and Wolfgang Huber. 2009. “Mapping Identifiers for the Integration of Genomic Datasets with the r/Bioconductor Package biomaRt.” Nature Protocols 4 (8): 1184–91.  
+
 Gillespie, Marc, Bijay Jassal, Ralf Stephan, et al. 2022. “The Reactome Pathway Knowledgebase 2022.” Nucleic Acids Research 50 (D1): D687–92.  
+
 Isserlin, Ruth. 2026d. “Lecture 10 - Recap and GSEA.” In Quercus. https://q.utoronto.ca/courses/415975/files/42294411?module_item_id=7609305.  
-Isserlin, Ruth. 2026e. “Lecture 11 - Enrichment Map and Other Cytoscape Appsother Cytoscape Apps.” In Quercus. https://q.utoronto.ca/courses/415975/files/41111442?module_item_id=7359459.  
+
+Isserlin, Ruth. 2026e. “Lecture 11 - Enrichment Map and Other Cytoscape Appsother Cytoscape Apps.” In Quercus. 
+https://q.utoronto.ca/courses/415975/files/41111442?module_item_id=7359459.  
+
 Isserlin, Ruth. 2026h. “Lecture 7 - Annotation Datasets.” In Quercus. https://q.utoronto.ca/courses/415975/files/41111476?module_item_id=7359420.  
+
 Isserlin, Ruth. 2026i. “Lecture 7 - Intro to Pathway Analysis.” In Quercus. https://q.utoronto.ca/courses/415975/files/41111477?module_item_id=7359430.  
+
 Kanehisa, Minoru, and Susumu Goto. 2000. “KEGG: Kyoto Encyclopedia of Genes and Genomes.” Nucleic Acids Research 28 (1): 27–30.  
+
 Kolberg, Liis, Uku Raudvere, Ivan Kuzmin, Jaak Vilo, and Hedi Peterson. 2020. “Gprofiler2–an r Package for Gene List Functional Enrichment Analysis and Namespace Conversion Toolset.” F1000Research 9. https://doi.org/10.12688/f1000research.24956.2.  
+
 Martens, Marvin, Ammar Ammar, Andra Riutta, et al. 2021. “WikiPathways: Connecting Communities.” Nucleic Acids Research 49 (D1): D613–21.  
+
 Müller, Kirill, and Hadley Wickham. 2023. Tibble: Simple Data Frames. https://cran.r-project.org/package=tibble.  
+
 Prakash, Vinay, Brandon B Carson, Justin S Feheley, et al. 2019. “Ribosome Biogenesis During Cell Cycle Arrest Fuels EMT in Development and Disease.” Nature Communications 10 (1): 2110. https://doi.org/10.1038/s41467-019-10100-8.  
+
 Raby, Katherine L, Chrysanthi Michaeloudes, Jack Tonkin, Kian Fan Chung, and Pankaj K Bhavsar. 2023. “Mechanisms of Airway Epithelial Injury and Abnormal Repair in Asthma and COPD.” Frontiers in Immunology 14: 1201658. https://doi.org/10.3389/fimmu.2023.1201658.  
+
 Reimand, Jüri, Ruth Isserlin, Veronique Voisin, et al. 2019. “Pathway Enrichment Analysis and Visualization of Omics Data Using g:profiler, GSEA, Cytoscape and EnrichmentMap.” Nature Protocols 14 (2): 482–517. https://doi.org/10.1038/s41596-018-0103-9.  
+
 Robinson, Mark D, David J McCarthy, and Gordon K Smyth. 2010. “edgeR: A Bioconductor Package for Differential Expression Analysis of Digital Gene Expression Data.” Bioinformatics 26 (1): 139–40.  
+
 Shannon, Paul, Andrew Markiel, Owen Ozier, et al. 2003. “Cytoscape: A Software Environment for Integrated Models of Biomolecular Interaction Networks.” Genome Research 13 (11): 2498–504. https://doi.org/10.1101/gr.1239303.  
+
 Subramanian, Aravind, Pablo Tamayo, Vamsi K Mootha, et al. 2005. “Gene Set Enrichment Analysis: A Knowledge-Based Approach for Interpreting Genome-Wide Expression Profiles.” Proceedings of the National Academy of Sciences 102 (43): 15545–50. https://doi.org/10.1073/pnas.0506580102.  
+
 Werder, Rhiannon B, Kayleigh A Berthiaume, Carly Merritt, et al. 2023. “The COPD GWAS Gene ADGRG6 Instructs Function and Injury Response in Human iPSC-Derived Type II Alveolar Epithelial Cells.” The American Journal of Human Genetics 110 (10): 1735–49. https://doi.org/10.1016/j.ajhg.2023.08.017.  
+
 Wickham, Hadley. 2021. Ggplot2: Elegant Graphics for Data Analysis. https://cran.r-project.org/package=ggplot2.  
+
 Wickham, Hadley, Romain François, Lionel Henry, and Kirill Müller. 2023. Dplyr: A Grammar of Data Manipulation. https://cran.r-project.org/package=dplyr.   
+
 Wickham, Hadley, and Lionel Girlich. 2023. Tidyr: Tidy Messy Data. https://cran.r-project.org/package=tidyr.  
 Xie, Yihui. 2023. Knitr: A General-Purpose Package for Dynamic Report Generation in r. https://cran.r-project.org/package=knitr.  
