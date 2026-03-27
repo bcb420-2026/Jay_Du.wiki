@@ -1,6 +1,7 @@
 # Normalisation Exercise Log
 
 **Date:** February 9th, 2026  
+**Duration:** 3-4 hours
 
 Completed the GEOmetadb exercises for the following series:  
 **GSE IDs:** GSE119732, GSE122380
