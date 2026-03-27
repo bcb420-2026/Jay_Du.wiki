@@ -73,7 +73,7 @@ This wiki documents my learning progress, technical skill development, and refle
 
 ### 📝 Project Summary
 
-Hearing my father’s constant, heavy cough and watching him smoke two to three packs a week has made the biology of lung disease feel very real to me. Because of this personal connection, I chose to analyze the study (GEO223077), which focuses on the effects of cigarette smoke, as this paper specifically highlights an important factor associated with an increased risk of Chronic Obstructive Pulmonary Disease: **ADGRG6**.
+Hearing my father’s constant, heavy cough and watching him smoke two to three packs a week has made the biology of lung disease feel very real to me. Because of this personal connection, I chose to analyze the study (GEO223077), as this paper specifically highlights an important factor associated with an increased risk of Chronic Obstructive Pulmonary Disease: **ADGRG6**.
 
 After analying Differentially Expressed Genes, ORA and GSEA results, here are the key takeaways:
 
