@@ -1,7 +1,9 @@
 # KEGG Annotation Dataset
 
 **Date:** February 24th, 2026  
+**Duration:** 3 hours
 
+---
 
 ## What sort of data is it? What sort of information does it offer?
 
