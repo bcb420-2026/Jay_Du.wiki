@@ -5,35 +5,52 @@
 
 ---
 
-## Top term per data source
+## Objectives
+
+To explore ORA with g:profiler
+
+---
+
+## Procedures
+
+- Copy gene list to the g:profiler web interface:
+- Select appropriate threshold filter such as False Discovery Rate(FDR).
+- Select the desired annotated databases (e.g. GO:BP, KEGG)
+- Query the analysis and filter out geneset that are too small (< 5) or too big (> 200). Then interpret results.
+
+---
+
+## Result
+
+### Top term per data source
 
  - **GO:BP**: Immune system process (GO:0002376)
  - **Reactome**: Immune System (REAC:R-HSA-168256)
  - **WikiPathways**: Allograft rejection (TWP:WP2328)
 
-## Number of genes in each geneset
+### Number of genes in each geneset
 
  - **Immune system process (GO:0002376)**: 2871 genes
  - **Immune System (REAC:R-HSA-168256)**: 2085 genes
  - **Allograft rejection (TWP:WP2328)**: 88 genes
 
-## Number of query genes in each geneset (Overlaps)
+### Number of query genes in each geneset (Overlaps)
 
  - **Immune system process (GO:0002376)**: 429 genes
  - **Immune System (REAC:R-HSA-168256)**: 338 genes
  - **Allograft rejection (TWP:WP2328)**: 32 genes
 
-## Effect of limiting geneset size (5–200 genes)
+### Effect of limiting geneset size (5–200 genes)
 
 Yes, restricting geneset size to 5–200 genes would change the results. Broad terms such as “immune system process” were filtered out.  
 Now **antigen processing and presentation (GO:0019882)** is the top result for GO.  
 Similarly, **Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933)** became the top result for Reactome.  
 
-## Ovarian cancer subtype
+### Ovarian cancer subtype
 
 The strong enrichment for immune-related processes (e.g., immune system process, phagocytosis, lymphocyte aggregation) indicates that this gene list most closely represents the **Immunoreactive** ovarian cancer subtype.
 
-## Bonus: TFEC
+### Bonus: TFEC
 
 TFEC (ENSG00000105967) is annotated to the following enriched biological processes:
 
@@ -64,5 +81,3 @@ Overall, TFEC is enriched in broad regulatory and stimulus/stress-response pathw
 ## Reference
 
 Raudvere, U. (2026, Feb 27). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists. Nucleic Acids Research. https://biit.cs.ut.ee/gprofiler/
-
-{{CC-BY}}
