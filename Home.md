@@ -9,9 +9,15 @@ Each entry documents tutorials, assignments, and key learning milestones in BCB4
 ---
 
 ## 👤 Who I Am
+<div align="center">
 
 Hi! I'm Jay Du, a 4th year student in BCB420 course with an interest in Deep Learning and Neuroscience.  
+
+<img src="https://github.com/bcb420-2026/Jay_Du/blob/main/data/Jay.jpg" width="10%" />
+
 This wiki documents my learning progress, technical skill development, and reflections as I move through the course content and assignments.
+
+</div>
 
 ---
 
