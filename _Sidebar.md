@@ -23,7 +23,7 @@
 ---
 
 ### 🛠️ Technical Logs
-* [[Docker Image RNotebook Log|Docker Log]]
+* [[Account Set up|Docker Log]]
 
 ---
 *Last Updated: Feb 9, 2026*
