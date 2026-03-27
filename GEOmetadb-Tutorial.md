@@ -6,6 +6,22 @@
 Completed the GEOmetadb exercises for the following series:  
 **GSE IDs:** GSE201427, GSE166530, GSE162183, GSE186458  
 
+---
+
+## Objections
+
+To demonstrate technical proficiency in programmatic metadata mining by utilizing the GEOmetadb SQLite framework to explore, filter, and extract high-fidelity biological information from the Gene Expression Omnibus.
+
+---
+
+## Procedures
+
+Explore the database through filters and keywords using GEOmetadb.
+
+---
+
+## Result
+
 **Summary of Findings per GSE:**
 
 - **GSE201427**  
@@ -46,8 +62,12 @@ All code and results are available on GitHub:
 
 ---
 
+## Next Step
+
+Choose an interesting dataset for further analysis.
+
+---
+
 ## Reference
 
 Isserlin, R. (2026, Feb 10). Exercise_Finding_Expression_data. GitHub. https://github.com/bcb420-2026/Exercise_Finding_Expression_data
-
-{{CC-BY}}
