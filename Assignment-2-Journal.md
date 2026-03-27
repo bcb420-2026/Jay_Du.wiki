@@ -1,12 +1,47 @@
 # Journal and Process Log: Assignment 2
 
 **Date:** March 10th, 2026  
+**Duration:** 16 hours   
 
 Completed the thresholded(g:profiler) and non threshold over-representation analysis(GSEA) and generated visual presentations:  
 **GSE ID:** GSE223077
 
+---
+
+## Objectives  
+
+To perform functional enrichment analysis—utilizing both thresholded (g:Profiler) and non-thresholded (GSEA) methods—to identify the biological pathways and emergent networks driven by ADGRG6 knockdown in smoke-exposed alveolar cells.
+
+---
+
+## Procedure  
+
+- ORA (Thresholded): Used gprofiler2 with FDR < 0.05 on split gene lists (Up, Down, All). Annotated against GO:BP, KEGG, REAC, and WP.
+- GSEA (Non-thresholded): Created a .rnk file using the metric $sign(logFC) \times -\log_{10}(PValue)$. Then ran GSEA against the Bader Lab (Sept 2025) custom GMT to ensure high-fidelity, non-redundant pathway sets.
+- Visualization: Imported GSEA results into Cytoscape (v3.10+). Used EnrichmentMap to cluster pathways and AutoAnnotate (MCL clustering) to define thematic hubs.
+
+---
+
+## Result
+
 All code and results are available on GitHub:
 👉 [BCB420 Assignment 2 - GSE223077 Analysis](https://github.com/bcb420-2026/Jay_Du/A2_JayDu.Rmd)
+
+The most critical takeaway from the enrichment map is the reciprocal relationship between structure and growth. While the ORA highlighted a massive suppression of "Structural Integrity" (Cell Adhesion, Actin Cytoskeleton), the GSEA revealed a simultaneous surge in "Replicative Machinery" (E2F targets, Ribosome Biogenesis).
+
+My analysis suggests that ADGRG6 acts as a molecular "brake" or stabilizer. When knocked down, the iAT2 cells undergo a phenotypic shift: they lose their epithelial "niche" identity (evidenced by the blue down-regulated clusters in the map) and revert to a high-proliferative, metabolically expensive state (orange up-regulated clusters). This transition likely explains why these lungs are more injury-prone; the cells are prioritising division over the maintenance of the alveolar barrier.
+
+---
+
+## Conclusion
+
+The loss of ADGRG6 fundamentally reconfigures the alveolar transcriptome by driving a phenotypic shift that prioritizes rapid cell-cycle proliferation and DNA replication at the direct expense of maintaining critical epithelial structural integrity and junctional stability.
+
+---
+
+## Next Step
+
+Summarize my A1 and A2 into the final 7-minute presentation for Assignment 3.
 
 ---
 
