@@ -1,7 +1,9 @@
-# GESA Exercise
+# GSEA Exercise
 
 **Date:** February 27th, 2026  
+**Duration:** 3 hours
 
+---
 
 ## Why these parameters were used
 
