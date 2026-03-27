@@ -77,5 +77,3 @@ Karlsson, Maria et al. 2013. “GPR126 Is Essential for Myelin Sheath Maintenanc
 Kolde, Raivo. 2019. Pheatmap: Pretty Heatmaps. https://cran.r-project.org/package=pheatmap.  
 Robinson, Mark D, David J McCarthy, and Gordon K Smyth. 2010. “edgeR: A Bioconductor Package for Differential Expression Analysis of Digital Gene Expression Data.” Bioinformatics 26 (1): 139–40.  
 Werder, Rhiannon B, Kayleigh A Berthiaume, Carly Merritt, et al. 2023. “The COPD GWAS Gene ADGRG6 Instructs Function and Injury Response in Human iPSC-Derived Type II Alveolar Epithelial Cells.” The American Journal of Human Genetics 110 (10): 1735–49. https://doi.org/10.1016/j.ajhg.2023.08.017.  
-
-{{CC-BY}}
