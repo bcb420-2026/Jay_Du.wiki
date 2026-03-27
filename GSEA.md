@@ -5,6 +5,22 @@
 
 ---
 
+## Objectives
+
+Learn how to perform non thresholded analysis through Gene Set Enrichment Analysis(GSEA).
+
+---
+
+# Procedures
+
+- Obtain the differentially expressed genes and generate the rankings.
+- Choose a annotated pathwya GMT and specify a version for reproducability.
+- Run GSEA with genes, rankings and GMT.
+- Perform analysis on the pathway enrichment result.
+
+
+---
+
 ## Results
 
 ### Why these parameters were used
