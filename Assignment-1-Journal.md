@@ -1,6 +1,6 @@
 # Journal and Process Log: Assignment 1
 
-**Date:** February 10th, 2026
+**Date:** February 10th, 2026  
 **Duration:** 17 hours  
 
 Completed the data selection, preprocessing, and differential expression analysis for the following series:  
