@@ -13,33 +13,39 @@ Explore how to import GSEA results to Cytoscape and visualizing pathway enrichme
 
 ## Procedures
 
-1. Install Enrichment Map pipeline 
-2. Run Enrichment Map app and import the result folder. 
+### 1. Install Enrichment Map pipeline 
+
+### 2. Run Enrichment Map app and import the result folder. 
 <div align="left">
-  <img src="data/cytoscape_interface_step1.png" width="80%" />
+  <img src="https://github.com/bcb420-2026/Jay_Du/blob/main/data/cytoscape_interface_step1.png" width="80%" />
   <p><strong>Figure 1: Run Enrichment Map</strong></p>
 </div>
+
 <div align="left">
-  <img src="data/cytoscape_interface_step2.png" width="80%" />
+  <img src="https://github.com/bcb420-2026/Jay_Du/blob/main/data/cytoscape_interface_step2.png" width="80%" />
   <p><strong>Figure 2: Import GSEA folder</strong></p>
 </div>
-3. Tune the cutoffs
+
+### 3. Tune the cutoffs
 <div align="left">
-  <img src="data/cytoscape_interface_step3.png" width="80%" />
+  <img src="https://github.com/bcb420-2026/Jay_Du/blob/main/data/cytoscape_interface_step3.png" width="80%" />
   <p><strong>Figure 3: Tune Cutoffs </strong></p>
 </div>
-4. Test layouts and drag nodes until the map get interpretable.
+
+### 4. Test layouts and drag nodes until the map get interpretable.
 <div align="left">
-  <img src="data/A2_cytoscape.png" width="80%" />
+  <img src="https://github.com/bcb420-2026/Jay_Du/blob/main/data/A2_cytoscape.png" width="80%" />
   <p><strong>Figure 4: Final Enrichment Pathway Map</strong></p>
 </div> 
-5. Stack it into a summarized map with Autoannotate
+
+### 5. Stack it into a summarized map with AutoAnnotate
 <div align="left">
-  <img src="data/cytoscape_interface_step5.png" width="80%" />
-  <p><strong>Figure 5.1: Autoannotate Step </strong></p>
+  <img src="https://github.com/bcb420-2026/Jay_Du/blob/main/data/cytoscape_interface_step5.png" width="80%" />
+  <p><strong>Figure 5.1: AutoAnnotate Step </strong></p>
 </div> 
+
 <div align="left">
-  <img src="data/A2_summary_network.png" width="80%" />
+  <img src="https://github.com/bcb420-2026/Jay_Du/blob/main/data/A2_summary_network.png" width="80%" />
   <p><strong>Figure 5.2: Summarized Map </strong></p>
 </div> 
 
