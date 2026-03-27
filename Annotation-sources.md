@@ -5,7 +5,15 @@
 
 ---
 
-## What sort of data is it? What sort of information does it offer?
+## Objectives
+
+To explore different annotation databases. I chose Kyoto Encyclopedia of Genes and Genomes (KEGG).
+
+---
+
+## Result
+
+### What sort of data is it? What sort of information does it offer?
 
 [KEGG (Kyoto Encyclopedia of Genes and Genomes)](https://www.kegg.jp/) is a curated biological database that annotates genes in the context of:
 
@@ -19,20 +27,20 @@ For human genes (organism code "hsa"), KEGG links genes to pathways, molecular s
 
 ---
 
-## When and where was it published?
+### When and where was it published?
 
 **KEGG** was initiated in 1995 at Kyoto University, Japan.  
 The foundational publication listed in the reference section.
 
 ---
 
-## Is this annotation set updated regularly or static?
+### Is this annotation set updated regularly or static?
 
 **KEGG** is actively maintained and updated with continuous curation of pathways, orthology assignments, and disease data.
 
 ---
 
-## Where can I find this data?
+### Where can I find this data?
 
 - Main site: https://www.kegg.jp/  
 - Genome portal: https://www.genome.jp/kegg/  
@@ -40,7 +48,7 @@ The foundational publication listed in the reference section.
 
 ---
 
-## How is the data formatted and released?
+### How is the data formatted and released?
 
 **KEGG** data are released as:
 
@@ -51,7 +59,7 @@ The foundational publication listed in the reference section.
 
 ---
 
-## What identifiers are associated with these annotations?
+### What identifiers are associated with these annotations?
 
 KEGG uses:
 
@@ -76,5 +84,3 @@ Kanehisa, M., & Goto, S. (2000). KEGG: Kyoto Encyclopedia of Genes and Genomes. 
 Kanehisa, M., Furumichi, M., Sato, Y., Ishiguro-Watanabe, M., & Tanabe, M. (2023). KEGG: integrating viruses and cellular organisms. Nucleic Acids Research, 51(D1), D587–D592. https://doi.org/10.1093/nar/gkac963  
 
 KEGG: Kyoto Encyclopedia of Genes and Genomes. (2026). [https://www.kegg.jp/](https://www.kegg.jp/?utm_source=chatgpt.com)  
-
-{{CC-BY}}
