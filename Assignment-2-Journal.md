@@ -45,14 +45,14 @@ Summarize my A1 and A2 into the final 7-minute presentation for Assignment 3.
 
 ---
 
-# Thoughts on the Assignment
+## Thoughts on the Assignment
 
 Overall, this assignment was a highly valuable experience that provided great hands-on familiarity with ORA and GSEA enrichment analysis workflows. While interpreting the biological pathways was very rewarding, navigating Cytoscape proved to be a significant challenge due to its steep learning curve and clunky interface. In particular, the tediousness of arranging networks—especially having to select nodes one by one without an intuitive region-selection tool—was frustrating, but the analytical skills gained ultimately made the effort worthwhile.
 
 
 ---
 
-# Reference
+## Reference
 
 Allaire, J. J., Y. Xie, J. McPherson, et al. 2023. R Markdown: Dynamic Documents for r. https://cran.r-project.org/package=rmarkdown.  
 Ashburner, Michael, Catherine A Ball, Judith A Blake, et al. 2000. “Gene Ontology: Tool for the Unification of Biology.” Nature Genetics 25 (1): 25–29.  
