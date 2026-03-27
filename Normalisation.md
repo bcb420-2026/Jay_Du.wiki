@@ -36,7 +36,7 @@ All code and results are available on GitHub:
 
 ## Next Step
 
-Learn how to perform analysis
+Learn how to perform analysis.
 
 ---
 
