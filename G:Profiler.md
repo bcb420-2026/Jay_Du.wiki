@@ -78,6 +78,12 @@ Overall, TFEC is enriched in broad regulatory and stimulus/stress-response pathw
 
 ---
 
+## Next Step
+
+Perform non-thresholded analysis and compare the results.
+
+---
+
 ## Reference
 
 Raudvere, U. (2026, Feb 27). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists. Nucleic Acids Research. https://biit.cs.ut.ee/gprofiler/
