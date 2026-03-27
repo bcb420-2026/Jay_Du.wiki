@@ -1,6 +1,7 @@
 # Identifier Mapping Log
 
 **Date:** February 9th, 2026  
+**Duration:** 3 hours
 
 Completed the identifying mapping and distribution exercises for the following series:
 GSE IDs: GSE119732, GSE233947
