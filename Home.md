@@ -24,6 +24,9 @@ This wiki documents my learning progress, technical skill development, and refle
 - **[GEOmetadb Tutorial](https://github.com/bcb420-2026/Jay_Du/wiki/GEOmetadb-Tutorial)**  
   *Last edited: Mar 27th, 2026*
 
+- **[Annotation Sources](https://github.com/bcb420-2026/Jay_Du/wiki/Annotation-sources)**  
+  *Last edited: Mar 27th, 2026*
+
 ---
 
 ### Data Processing & Analysis
@@ -34,12 +37,6 @@ This wiki documents my learning progress, technical skill development, and refle
   *Last edited: Mar 27th, 2026*
 
 - **[Differential Expression Analysis](https://github.com/bcb420-2026/Jay_Du/wiki/Differential-Expression-Analysis)**  
-  *Last edited: Mar 27th, 2026*
-
----
-
-### Data Annotation
-- **[Annotation Sources](https://github.com/bcb420-2026/Jay_Du/wiki/Annotation-sources)**  
   *Last edited: Mar 27th, 2026*
 
 ---
