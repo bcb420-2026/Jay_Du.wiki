@@ -3,8 +3,7 @@
 **Date:** March 24th, 2026  
 **Duration:** 10 hours
 
-Link to A3 Presentation Slides:
-👉 [BCB420 Assignment 3 - Project Presentation](https://github.com/bcb420-2026/Jay_Du/A3_JayDu.pdf)  
+---
 
 ## Objectives  
 
@@ -19,6 +18,9 @@ Took the results from A1 and A2 and summarize it into a presentation ppt. Did re
 ---
 
 ## Result
+
+Link to A3 Presentation Slides:
+👉 [BCB420 Assignment 3 - Project Presentation](https://github.com/bcb420-2026/Jay_Du/A3_JayDu.pdf)  
 
 Originally include biopathways and more details but realizing that will surpass the 7 min mark by too much.
 Eventially managed to compress the info to 7 min 30 sec ish.
