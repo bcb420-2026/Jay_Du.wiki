@@ -13,7 +13,7 @@ To explore ORA with g:profiler
 
 ## Procedures
 
-- Copy the differentially expressed gene list to the g:profiler web interface.
+- Copy the differentially expressed gene list to the [g:profiler web interface](https://biit.cs.ut.ee/gprofiler/gost).
 - Select appropriate threshold filter such as False Discovery Rate(FDR).
 - Select the desired annotated databases (e.g. GO:BP, KEGG)
 - Query the analysis and filter out geneset that are too small (< 5) or too big (> 200). Then interpret results.
