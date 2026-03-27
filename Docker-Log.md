@@ -31,6 +31,12 @@ Built a custom Docker image from `bcb420-base-image` with DESeq2, pheatmap, and 
 
 Prepared to enjoy the course!
 
+---
+
+## References
+
+Docker Inc. 2026. “Docker Desktop and Engine Platform.” https://www.docker.com/.  
+Isserlin, Ruth. 2026. “bcb420-base-image.” Docker Hub. https://hub.docker.com/repository/docker/risserlin/bcb420-base-image.
 
 
 
