@@ -62,18 +62,32 @@ The final stage of this assignment was a logistical challenge, as adjusting the 
 
 ## Reference
 
-Lukas. (n.d.). Close-up photo of lighted cigarette stick [Photograph]. Pexels. https://www.pexels.com/photo/close-up-photo-of-lighted-cigarette-stick-70088/  
+Lukas. (n.d.). Close-up photo of lighted cigarette stick [Photograph]. Pexels. https://www.pexels.com/photo/close-up-photo-of-lighted-cigarette-stick-70088  
+
 Barnes, Peter J. 2017. “Cellular and Molecular Mechanisms of Chronic Obstructive Pulmonary Disease.” Clinics in Chest Medicine 38 (2): 155–68.  
+
 Davis, Sean, and Paul S Meltzer. 2007. “GEOquery: A Bridge Between the Gene Expression Omnibus (GEO) and BioConductor.” Bioinformatics 23 (14): 1846–47.  
+
 Durinck, Steffen, Paul T Spellman, Ewan Birney, and Wolfgang Huber. 2009. “Mapping Identifiers for the Integration of Genomic Datasets with the r/Bioconductor Package biomaRt.” Nature Protocols 4 (8): 1184–91.  
+
 Hawkins, Finn, Paul Kramer, Aditya Jacob, et al. 2017. “Derivation and Expansion of Dynamic, Airway-Like and Alveolar-Like Organoids from Human Pluripotent Stem Cells.” Nature Protocols 12 (10): 2114–38.  
+
 Isserlin, Ruth. 2026a. “Exercise_data_normalization.” In GitHub. https://github.com/bcb420-2026/Exercise_data_normalization.  
+
 Isserlin, Ruth. 2026b. “Exercise_differential_expression.” In GitHub. https://github.com/bcb420-2026/Exercise_differential_expression.  
+
 Isserlin, Ruth. 2026c. “Exercise_identifier_mapping.” In GitHub. https://github.com/bcb420-2026/Exercise_identifier_mapping.  
+
 Isserlin, Ruth. 2026d. “Lecture 5 - Identifier Mapping.” In Quercus. https://q.utoronto.ca/courses/415975/files/41771201?module_item_id=7554149.  
+
 Isserlin, Ruth. 2026e. “Lecture 6 - Differential Expression.” In Quercus. https://q.utoronto.ca/courses/415975/files/41929669?module_item_id=7568912.  
+
 Isserlin, Ruth. 2026f. “Lecture_normalizations.html.” In Quercus. https://q.utoronto.ca/courses/415975/files/41771205?module_item_id=7568469&fd_cookie_set=1.  
+
 Karlsson, Maria et al. 2013. “GPR126 Is Essential for Myelin Sheath Maintenance in Mice and Humans.” Journal of Clinical Investigation.  
+
 Kolde, Raivo. 2019. Pheatmap: Pretty Heatmaps. https://cran.r-project.org/package=pheatmap.  
+
 Robinson, Mark D, David J McCarthy, and Gordon K Smyth. 2010. “edgeR: A Bioconductor Package for Differential Expression Analysis of Digital Gene Expression Data.” Bioinformatics 26 (1): 139–40.  
+
 Werder, Rhiannon B, Kayleigh A Berthiaume, Carly Merritt, et al. 2023. “The COPD GWAS Gene ADGRG6 Instructs Function and Injury Response in Human iPSC-Derived Type II Alveolar Epithelial Cells.” The American Journal of Human Genetics 110 (10): 1735–49. https://doi.org/10.1016/j.ajhg.2023.08.017.  
