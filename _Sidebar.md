@@ -15,6 +15,7 @@
 * **Enrichment Analysis**
     * [[G:Profiler]]
     * [[GSEA]]
+    * [[Cytoscape]]
 * **Assignments**
     * [[Journal for Assignment 1|Assignment 1 Journal]]
     * [[Journal for Assignment 2|Assignment 2 Journal]]
