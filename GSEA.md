@@ -5,33 +5,35 @@
 
 ---
 
-## Why these parameters were used
+## Results
 
-### Preranked Analysis
+### Why these parameters were used
+
+#### Preranked Analysis
 The dataset already contained a ranked gene list. Therefore, preranked GSEA was appropriate because:
 - We are analyzing a ranking metric (e.g., logFC or statistic)
 - It preserves both direction and magnitude of differential expression
 
-### no IEA + Pathways
+#### no IEA + Pathways
 - Excluding IEA removes electronically inferred annotations
 - Improves biological confidence and reproducibility
 
-### Gene Set Size Filters
+#### Gene Set Size Filters
 - **Min = 15**: Removes very small gene sets that inflate enrichment scores
 - **Max = 200**: Removes overly broad gene sets that reduce interpretability
 
-### After filtering:
+#### After filtering:
 - 5,736 gene sets were analyzed
 - 15,194 genes were included
 
-### Gene Set Permutation
+#### Gene Set Permutation
 Required for preranked GSEA because:
 - Phenotype labels are not being permuted
 - Ensures valid statistical inference
 
 ---
 
-## Top gene set – Mesenchymal subtype (na_pos)
+### Top gene set – Mesenchymal subtype (na_pos)
 
 **Gene Set:** HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION  
 
@@ -58,7 +60,7 @@ This confirms strong extracellular matrix remodeling and EMT activation in the m
 
 ---
 
-## Top gene set – Immunoreactive subtype (na_neg)
+### Top gene set – Immunoreactive subtype (na_neg)
 
 **Gene Set:** HALLMARK_INTERFERON_ALPHA_RESPONSE  
 
@@ -93,5 +95,3 @@ Detailed report are available at Github:
 ## Reference
 
 Broad Institute & UC San Diego. (2026, Feb 27). Gene Set Enrichment Analysis (GSEA) software. https://www.gsea‑msigdb.org/gsea/index.jsp
-
-{{CC-BY}}
