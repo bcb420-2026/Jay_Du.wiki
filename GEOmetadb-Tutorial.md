@@ -1,6 +1,7 @@
 # GEOmetadb Exercise Log
 
 **Date:** February 8th, 2026  
+**Duration:** 3 hours
 
 Completed the GEOmetadb exercises for the following series:  
 **GSE IDs:** GSE201427, GSE166530, GSE162183, GSE186458  
