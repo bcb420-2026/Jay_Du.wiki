@@ -21,19 +21,19 @@ This wiki documents my learning progress, technical skill development, and refle
 
 
 ### Databases & Resources
-- **[GEOmetadb Tutorial](https://github.com/bcb420-2026/Jay_Du/wiki/GEOmetadb-tutorial)**  
+- **[GEOmetadb Tutorial](https://github.com/bcb420-2026/Jay_Du/wiki/GEOmetadb-Tutorial)**  
   *Last edited: Mar 27th, 2026*
 
 ---
 
 ### Data Processing & Analysis
-- **[Identifier Mapping](https://github.com/bcb420-2026/Jay_Du/wiki/Identifier-mapping)**  
+- **[Identifier Mapping](https://github.com/bcb420-2026/Jay_Du/wiki/Identifier-Mapping)**  
   *Last edited: Mar 27th, 2026*
 
 - **[Normalisation](https://github.com/bcb420-2026/Jay_Du/wiki/Normalisation)**  
   *Last edited: Mar 27th, 2026*
 
-- **[Differential Expression Analysis](https://github.com/bcb420-2026/Jay_Du/wiki/Differential-expression-analysis)**  
+- **[Differential Expression Analysis](https://github.com/bcb420-2026/Jay_Du/wiki/Differential-Expression-Analysis)**  
   *Last edited: Mar 27th, 2026*
 
 ---
@@ -54,13 +54,13 @@ This wiki documents my learning progress, technical skill development, and refle
 ---
 
 ### Assignments
-- **[Assignment 1 Journal](https://github.com/bcb420-2026/Jay_Du/wiki/Journal-for-Assignment-1)**  
+- **[Assignment 1 Journal](https://github.com/bcb420-2026/Jay_Du/wiki/Assignment-1-Journal)**  
   *Last edited: Mar 27th, 2026*
 
-- **[Assignment 2 Journal](https://github.com/bcb420-2026/Jay_Du/wiki/Journal-for-Assignment-2)**  
+- **[Assignment 2 Journal](https://github.com/bcb420-2026/Jay_Du/wiki/Assignment-2-Journal)**  
   *Last edited: Mar 27th, 2026*
 
-- **[Assignment 3 Presentation](https://github.com/bcb420-2026/Jay_Du/wiki/Presentation-for-Assignment-e)**  
+- **[Assignment 3 Presentation](https://github.com/bcb420-2026/Jay_Du/wiki/Assignment-3-Presentation)**  
   *Last edited: Mar 27th, 2026*
 
 ---
