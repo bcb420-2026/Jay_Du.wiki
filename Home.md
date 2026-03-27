@@ -73,6 +73,10 @@ This wiki documents my learning progress, technical skill development, and refle
 
 ### 📝 Project Summary
 
+Hearing my father’s constant, heavy cough and watching him smoke two to three packs a week has made the biology of lung disease feel very real to me. Because of this personal connection, I chose to analyze the study (GEO223077), which focuses on the effects of cigarette smoke, as this paper specifically highlights an important factor associated with an increased risk of Chronic Obstructive Pulmonary Disease: **ADGRG6**.
+
+After analying Differentially Expressed Genes, ORA and GSEA results, here are the key takeaways:
+
 - ADGRG6 (GPR126) is a critical regulator in type 2 alveolar epithelial cells, controlling cell proliferation, cytoskeletal organization, and cell junction integrity.
 - Knockdown of ADGRG6 leads to increased cell proliferation but disrupted cytoskeleton and weakened cell-cell adhesion, highlighting its role in maintaining alveolar structure.
 - Cigarette smoke exposure amplifies these effects, further promoting proliferation and impairing apical junctions, demonstrating a gene-environment interaction in Chronic Obstructive Pulmonary Disease(COPD) pathogenesis.
