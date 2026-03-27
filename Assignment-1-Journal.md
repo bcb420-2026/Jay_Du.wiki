@@ -1,17 +1,46 @@
 # Journal and Process Log: Assignment 1
 
-**Date:** February 10th, 2026  
+**Date:** February 10th, 2026
+**Duration:** 17 hours  
 
 Completed the data selection, preprocessing, and differential expression analysis for the following series:  
 **GSE ID:** GSE223077
 
-**Key Learnings:** 
-- **Search Strategy:** Direct keyword pivots (e.g., from "nicotine" to "cigarette smoke") are often necessary to find high-fidelity datasets with proper biological replication.
-- **Identifier Noise:** Non-standard gene identifiers (e.g., those starting with "AL" or ending in "AS") typically represent transcriptomic noise or non-coding regions that do not map to HUGO symbols and should be filtered to maintain statistical power.
-- **Statistical Robustness:** Using the edgeR Quasi-Likelihood pipeline provides a more conservative and reliable dispersion estimate than standard methods, which is crucial when analyzing environmental stressors.
+---
+
+# Objectives
+
+To identify, preprocess, and perform differential expression analysis on a high-quality human RNA-seq dataset (GSE223077) to investigate the transcriptomic response of Alveolar Type II cells to cigarette smoke and ADGRG6 knockdown
+
+---
+
+# Procedure
+
+- Selection: Pivoted search from "nicotine" to "cigarette smoke" to find a dataset with sufficient biological replicates (n=3 per group).
+- Cleaning: Filtered non-standard gene identifiers (e.g., "AL" and "AS" prefixes) using a biomaRt validation loop against the HUGO database.
+- Normalization: Applied TMM normalization via edgeR to correct for library size variation (ranging from 40M to 80M reads).
+- Analysis: Utilized the Quasi-Likelihood (QL) pipeline to estimate dispersion and test contrasts between groups.
+
+---
+
+# Result
 
 All code and results are available on GitHub:  
 👉 [BCB420 Assignment 1 - GSE223077 Analysis](https://github.com/bcb420-2026/Jay_Du/A1_JayDu.Rmd)  
+
+Successfully mapped and retained 15,080 high-confidence genes. MDS plots showed distinct clustering, with Dimension 1 (36% variance) clearly separating samples by Genotype (ADGRG6-kd vs. WT).
+
+---
+
+# Conclusion
+
+The primary driver of transcriptomic variance in this model is Genotype, suggesting that the loss of the ADGRG6 mechanosensor fundamentally reconfigures the cellular state even before environmental stress is applied. My interpretation of the Volcano plot results, specifically the high significance of detoxification genes like CYP1B1 confirms that the iAT2 model is biologically responsive to cigarette smoke in a way that mirrors human clinical pathology. The technical success of the clustering validates the preprocessing pipeline and ensures that downstream pathway analysis (Assignment 2) will be grounded in robust biological signal.
+
+---
+
+# Next Step
+
+Transition to functional enrichment analysis (Assignment 2) to determine which specific biological pathways (e.g., oxidative stress, inflammatory signaling) are most affected by the ADGRG6 deficiency.
 
 ---
 
