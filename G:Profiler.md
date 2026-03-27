@@ -1,6 +1,9 @@
 # G:Profiler Exercise
 
 **Date:** February 27th, 2026  
+**Duration:** 2 hours
+
+---
 
 ## Top term per data source
 
